@@ -1,0 +1,12 @@
+{
+  "minChars": 80,
+  "debounceMs": 150,
+  "model": "assets/<model-name>.onnx",
+  "piperBin": "piper",
+  "playerCmd": "aplay -r 22050 -f S16_LE -t raw -",
+  "interruptOnNewMessage": true,
+  "simplifyPathsForTts": true,
+  "pathTailSegments": 2,
+  "maxPathLength": 30,
+  "speakToolMarkers": true
+}
